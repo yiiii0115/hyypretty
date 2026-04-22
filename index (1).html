@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2048 Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>2048 Game</h1>
+        <div class="score-container">
+            Score: <span id="score">0</span> | Best: <span id="best-score">0</span>
+        </div>
+        <div id="game-board" class="game-board"></div>
+        <div class="game-message" id="game-message"></div>
+        <button id="new-game-btn">New Game</button>
+
+        <div id="mini-game-overlay" class="mini-game-overlay">
+            <div id="mini-game-container" class="mini-game-container">
+                <h2>Catch the Square!</h2>
+                <canvas id="miniGameCanvas" width="300" height="200"></canvas>
+                <p class="mini-game-instruction">Use mouse to move player<br><span style="color: #e06c75; font-weight: bold;">Warning: Bombs deduct points!</span></p>
+                <div id="mini-game-results" style="display: none; margin: 10px 0;">
+                    <p style="font-size: 1.5em; color: #776e65; font-weight: bold;">Mini-Game Over!</p>
+                    <p>Items caught: <span id="finalItems">0</span></p>
+                    <p>Bonus Score: +<span id="bonusScore">0</span></p>
+                </div>
+                <p id="mini-game-stats">Score: <span id="miniGameScore">0</span> | Misses: <span id="miniGameMisses">0</span></p>
+                <button id="miniGameStartBtn">Start Mini-Game</button>
+                <button id="miniGameCloseBtn">Close</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
